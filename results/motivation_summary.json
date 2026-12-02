@@ -1,0 +1,44 @@
+{
+ "bm25": {
+  "gold_files": 382,
+  "gold_in_top1": 0.306282722513089,
+  "gold_in_top5": 0.612565445026178,
+  "gold_in_top20": 0.8167539267015707,
+  "gold_beyond_50": 0.07853403141361257,
+  "missed_gold_files": 148,
+  "missed_import_neighbour_of_top5": 0.5743243243243243,
+  "missed_same_dir_as_top5": 0.47297297297297297,
+  "missed_structurally_near_top5": 0.6621621621621622,
+  "chance_import_neighbour": 0.3624769430346651,
+  "chance_same_dir": 0.29814258481424516,
+  "top10_modal_dir_share": 0.4296652421652422,
+  "top10_distinct_dirs": 5.490384615384615
+ },
+ "dense": {
+  "gold_files": 382,
+  "gold_in_top1": 0.5445026178010471,
+  "gold_in_top5": 0.7801047120418848,
+  "gold_in_top20": 0.8979057591623036,
+  "gold_beyond_50": 0.041884816753926704,
+  "missed_gold_files": 84,
+  "missed_import_neighbour_of_top5": 0.6785714285714286,
+  "missed_same_dir_as_top5": 0.4523809523809524,
+  "missed_structurally_near_top5": 0.7738095238095238,
+  "chance_import_neighbour": 0.30367900385667296,
+  "chance_same_dir": 0.34918536711875775,
+  "top10_modal_dir_share": 0.5290242165242165,
+  "top10_distinct_dirs": 4.512820512820513
+ },
+ "cost": {
+  "read_p10": 207.0,
+  "read_p50": 957.0,
+  "read_p90": 1024.0,
+  "skim_mean": 139.99274729115695,
+  "read_mean": 780.2129500174764,
+  "full_file_p10": 273.0,
+  "full_file_p50": 2638.0,
+  "full_file_p90": 13987.0,
+  "full_file_mean": 5897.138034486777,
+  "candidates_per_issue": 110.03846153846153
+ }
+}

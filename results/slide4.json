@@ -1,0 +1,67 @@
+{
+ "setup": [
+  [
+   "Data  ",
+   {
+    "bold": true
+   }
+  ],
+  "Loc-Bench [2], 312 development issues, 99 repositories, 5-fold cross-validation by repository (247 test issues sealed); ~110 candidate files or ~131 functions per issue.   ",
+  [
+   "Judge  ",
+   {
+    "bold": true
+   }
+  ],
+  "Qwen2.5-Coder-7B, zero-shot Yes/No (file outline ~530 tokens, file read ~1130, function read ~590).   ",
+  [
+   "Priors  ",
+   {
+    "bold": true
+   }
+  ],
+  "weak = BM25 + issue mentions; strong = weak + fine-tuned SweRankEmbed [1]."
+ ],
+ "grid": [
+  [
+   "p4_1_anytime_file.png",
+   "Outline-first policies lead at every budget"
+  ],
+  [
+   "p4_2_anytime_fn.png",
+   "Functions: same pattern, +6.4 points at 64k tokens"
+  ],
+  [
+   "p4_3_paired.png",
+   "Anytime MRR: files +6.0 [+3.8, +8.0], functions +4.9 [+2.0, +7.9]"
+  ],
+  [
+   "p4_4_tokens.png",
+   "Rank-order's final quality with 8x and 10x fewer tokens"
+  ],
+  [
+   "p4_5_ablation.png",
+   "Relative evidence and outlines carry the gain"
+  ],
+  [
+   "p4_6_headroom.png",
+   "Reading adds most from a weak prior, with any judge size"
+  ]
+ ],
+ "takeaway": [
+  [
+   "Finding  ",
+   {
+    "bold": true
+   }
+  ],
+  "cheap, broad evidence first matches rank-order's final quality with 8x (files) and 10x (functions) fewer judge tokens; from the weak prior, 64k tokens reach 76.1 / 59.8 MRR.   ",
+  [
+   "Limits  ",
+   {
+    "bold": true
+   }
+  ],
+  "the fine-tuned dense retriever alone scores 76.3 / 58.1 with no judge tokens, and on top of it the judge adds +3.7 / +3.3; a fixed outline-first schedule is within 1.1 points of CARS."
+ ]
+}

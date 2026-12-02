@@ -1,0 +1,277 @@
+{
+ "0": {
+  "prior": {
+   "bm25_rel": 0.348,
+   "bm25_logrank": -1.25,
+   "mention_any": 0.116,
+   "mention_strong": 0.133,
+   "mention_sym": 0.048,
+   "log_chars": -0.083,
+   "is_init": -0.233,
+   "depth": -0.045,
+   "log_defs": 0.139
+  },
+  "own": {
+   "prior logit": 0.82,
+   "outline-only flag": 0.566,
+   "outline-only LLR": 0.368,
+   "read flag": 0.638,
+   "read LLR": 0.248,
+   "outline LLR given a read": -0.023,
+   "outline: score minus issue mean": 0.214,
+   "outline: gap to best": -0.536,
+   "outline: log rank": -0.557,
+   "read: score minus issue mean": 0.339,
+   "read: gap to best": -0.676,
+   "read: log rank": -0.336
+  },
+  "struct": {
+   "own": 0.979,
+   "max belief of a read import neighbour": 1.33,
+   "max belief of a read directory sibling": 0.69,
+   "log count of read import neighbours": -0.304,
+   "log count of read directory siblings": 0.427,
+   "max belief of any other read candidate": -2.281
+  },
+  "llr_outline": [
+   -2.6,
+   -0.27,
+   0.62,
+   1.23,
+   2.17,
+   2.64,
+   3.34,
+   5.36
+  ],
+  "llr_read": [
+   -2.52,
+   -0.14,
+   0.45,
+   0.78,
+   1.68,
+   2.45,
+   2.71,
+   5.02
+  ]
+ },
+ "1": {
+  "prior": {
+   "bm25_rel": 0.276,
+   "bm25_logrank": -1.291,
+   "mention_any": 0.094,
+   "mention_strong": 0.16,
+   "mention_sym": 0.06,
+   "log_chars": -0.038,
+   "is_init": -0.344,
+   "depth": -0.041,
+   "log_defs": 0.133
+  },
+  "own": {
+   "prior logit": 0.828,
+   "outline-only flag": 0.616,
+   "outline-only LLR": 0.423,
+   "read flag": 0.926,
+   "read LLR": 0.25,
+   "outline LLR given a read": 0.072,
+   "outline: score minus issue mean": 0.169,
+   "outline: gap to best": -0.255,
+   "outline: log rank": -0.75,
+   "read: score minus issue mean": 0.211,
+   "read: gap to best": -0.667,
+   "read: log rank": -0.398
+  },
+  "struct": {
+   "own": 0.991,
+   "max belief of a read import neighbour": 1.397,
+   "max belief of a read directory sibling": 0.115,
+   "log count of read import neighbours": -0.227,
+   "log count of read directory siblings": 0.374,
+   "max belief of any other read candidate": -2.322
+  },
+  "llr_outline": [
+   -2.57,
+   -0.27,
+   0.53,
+   1.19,
+   2.23,
+   2.87,
+   3.24,
+   5.66
+  ],
+  "llr_read": [
+   -2.53,
+   -0.13,
+   0.55,
+   0.81,
+   1.71,
+   2.4,
+   2.69,
+   4.92
+  ]
+ },
+ "2": {
+  "prior": {
+   "bm25_rel": 0.354,
+   "bm25_logrank": -1.386,
+   "mention_any": 0.115,
+   "mention_strong": 0.093,
+   "mention_sym": 0.08,
+   "log_chars": -0.275,
+   "is_init": -0.277,
+   "depth": -0.125,
+   "log_defs": 0.15
+  },
+  "own": {
+   "prior logit": 0.828,
+   "outline-only flag": 0.742,
+   "outline-only LLR": 0.357,
+   "read flag": 0.858,
+   "read LLR": 0.22,
+   "outline LLR given a read": 0.101,
+   "outline: score minus issue mean": 0.087,
+   "outline: gap to best": -0.258,
+   "outline: log rank": -0.641,
+   "read: score minus issue mean": 0.194,
+   "read: gap to best": -0.541,
+   "read: log rank": -0.456
+  },
+  "struct": {
+   "own": 0.953,
+   "max belief of a read import neighbour": 1.177,
+   "max belief of a read directory sibling": 0.736,
+   "log count of read import neighbours": 0.018,
+   "log count of read directory siblings": 0.171,
+   "max belief of any other read candidate": -2.342
+  },
+  "llr_outline": [
+   -2.55,
+   -0.41,
+   0.68,
+   1.12,
+   2.18,
+   2.36,
+   3.12,
+   5.4
+  ],
+  "llr_read": [
+   -2.48,
+   -0.29,
+   0.28,
+   1.06,
+   1.71,
+   2.34,
+   2.45,
+   4.58
+  ]
+ },
+ "3": {
+  "prior": {
+   "bm25_rel": 0.373,
+   "bm25_logrank": -1.153,
+   "mention_any": 0.151,
+   "mention_strong": 0.146,
+   "mention_sym": 0.033,
+   "log_chars": -0.11,
+   "is_init": -0.38,
+   "depth": -0.017,
+   "log_defs": 0.25
+  },
+  "own": {
+   "prior logit": 0.819,
+   "outline-only flag": 0.586,
+   "outline-only LLR": 0.344,
+   "read flag": 0.615,
+   "read LLR": 0.229,
+   "outline LLR given a read": 0.009,
+   "outline: score minus issue mean": 0.215,
+   "outline: gap to best": -0.225,
+   "outline: log rank": -0.63,
+   "read: score minus issue mean": 0.372,
+   "read: gap to best": -0.503,
+   "read: log rank": -0.388
+  },
+  "struct": {
+   "own": 0.983,
+   "max belief of a read import neighbour": 1.35,
+   "max belief of a read directory sibling": 0.373,
+   "log count of read import neighbours": -0.195,
+   "log count of read directory siblings": 0.406,
+   "max belief of any other read candidate": -2.337
+  },
+  "llr_outline": [
+   -2.6,
+   -0.26,
+   0.63,
+   1.09,
+   2.25,
+   2.69,
+   2.71,
+   5.25
+  ],
+  "llr_read": [
+   -2.47,
+   -0.36,
+   0.55,
+   0.62,
+   1.69,
+   2.33,
+   2.33,
+   4.45
+  ]
+ },
+ "4": {
+  "prior": {
+   "bm25_rel": 0.382,
+   "bm25_logrank": -1.224,
+   "mention_any": 0.164,
+   "mention_strong": 0.104,
+   "mention_sym": 0.045,
+   "log_chars": -0.12,
+   "is_init": -0.38,
+   "depth": -0.025,
+   "log_defs": 0.21
+  },
+  "own": {
+   "prior logit": 0.827,
+   "outline-only flag": 0.73,
+   "outline-only LLR": 0.335,
+   "read flag": 0.625,
+   "read LLR": 0.23,
+   "outline LLR given a read": 0.025,
+   "outline: score minus issue mean": 0.171,
+   "outline: gap to best": -0.427,
+   "outline: log rank": -0.705,
+   "read: score minus issue mean": 0.334,
+   "read: gap to best": -0.826,
+   "read: log rank": -0.323
+  },
+  "struct": {
+   "own": 0.979,
+   "max belief of a read import neighbour": 1.106,
+   "max belief of a read directory sibling": 0.394,
+   "log count of read import neighbours": -0.225,
+   "log count of read directory siblings": 0.384,
+   "max belief of any other read candidate": -2.264
+  },
+  "llr_outline": [
+   -2.59,
+   -0.32,
+   0.75,
+   1.12,
+   2.31,
+   3.03,
+   3.91,
+   6.01
+  ],
+  "llr_read": [
+   -2.52,
+   -0.21,
+   0.58,
+   0.76,
+   1.74,
+   2.8,
+   3.77,
+   5.12
+  ]
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "0": {
+  "prior": {
+   "bm25_rel": 0.283,
+   "bm25_logrank": -0.625,
+   "file_bm25_logrank": -0.909,
+   "file_mention": 0.114,
+   "name_mention": 0.285,
+   "class_mention": 0.113,
+   "log_chars": 0.265,
+   "is_method": -0.115,
+   "is_private": 0.089,
+   "log_file_funcs": -0.43
+  },
+  "own": {
+   "prior logit": 0.86,
+   "outline-only flag": 0.333,
+   "outline-only LLR": 0.702,
+   "read flag": 0.323,
+   "read LLR": -0.012,
+   "outline LLR given a read": 0.701,
+   "outline: score minus issue mean": 0.212,
+   "outline: gap to best": -0.26,
+   "outline: log rank": -0.587,
+   "read: score minus issue mean": 0.378,
+   "read: gap to best": -0.095,
+   "read: log rank": -0.365
+  },
+  "struct": {
+   "own": 1.024,
+   "max belief of a read same-file function": -0.337,
+   "max belief of a read same-class method": 0.518,
+   "log count of read same-file functions": 0.153,
+   "log count of read same-class methods": -0.158,
+   "max belief of any other read candidate": -0.994
+  },
+  "llr_outline": [
+   -2.48,
+   -0.34,
+   0.45,
+   0.9,
+   1.65,
+   2.16,
+   2.78,
+   4.71
+  ],
+  "llr_read": [
+   -2.0,
+   -0.89,
+   -0.25,
+   0.73,
+   1.25,
+   2.09,
+   2.77,
+   2.94
+  ]
+ },
+ "1": {
+  "prior": {
+   "bm25_rel": 0.253,
+   "bm25_logrank": -0.742,
+   "file_bm25_logrank": -0.859,
+   "file_mention": 0.139,
+   "name_mention": 0.263,
+   "class_mention": 0.099,
+   "log_chars": 0.245,
+   "is_method": -0.099,
+   "is_private": 0.136,
+   "log_file_funcs": -0.41
+  },
+  "own": {
+   "prior logit": 0.85,
+   "outline-only flag": 0.059,
+   "outline-only LLR": 0.632,
+   "read flag": 0.099,
+   "read LLR": 0.117,
+   "outline LLR given a read": 0.653,
+   "outline: score minus issue mean": 0.263,
+   "outline: gap to best": -0.145,
+   "outline: log rank": -0.555,
+   "read: score minus issue mean": 0.32,
+   "read: gap to best": 0.056,
+   "read: log rank": -0.43
+  },
+  "struct": {
+   "own": 1.024,
+   "max belief of a read same-file function": -0.257,
+   "max belief of a read same-class method": -0.093,
+   "log count of read same-file functions": 0.157,
+   "log count of read same-class methods": -0.093,
+   "max belief of any other read candidate": -0.757
+  },
+  "llr_outline": [
+   -2.47,
+   -0.22,
+   0.25,
+   0.91,
+   1.69,
+   2.32,
+   2.66,
+   4.96
+  ],
+  "llr_read": [
+   -2.07,
+   -0.93,
+   -0.02,
+   0.7,
+   1.24,
+   1.95,
+   2.81,
+   3.11
+  ]
+ },
+ "2": {
+  "prior": {
+   "bm25_rel": 0.137,
+   "bm25_logrank": -0.861,
+   "file_bm25_logrank": -0.981,
+   "file_mention": 0.058,
+   "name_mention": 0.246,
+   "class_mention": 0.168,
+   "log_chars": 0.261,
+   "is_method": -0.165,
+   "is_private": 0.033,
+   "log_file_funcs": -0.466
+  },
+  "own": {
+   "prior logit": 0.86,
+   "outline-only flag": 0.109,
+   "outline-only LLR": 0.642,
+   "read flag": 0.017,
+   "read LLR": -0.059,
+   "outline LLR given a read": 0.528,
+   "outline: score minus issue mean": 0.196,
+   "outline: gap to best": -0.339,
+   "outline: log rank": -0.436,
+   "read: score minus issue mean": 0.425,
+   "read: gap to best": -0.006,
+   "read: log rank": -0.318
+  },
+  "struct": {
+   "own": 1.019,
+   "max belief of a read same-file function": -0.196,
+   "max belief of a read same-class method": -0.098,
+   "log count of read same-file functions": 0.136,
+   "log count of read same-class methods": -0.108,
+   "max belief of any other read candidate": -0.724
+  },
+  "llr_outline": [
+   -2.4,
+   -0.33,
+   0.39,
+   0.91,
+   1.53,
+   1.95,
+   2.5,
+   5.04
+  ],
+  "llr_read": [
+   -2.03,
+   -0.68,
+   -0.3,
+   0.57,
+   1.22,
+   1.94,
+   2.48,
+   2.93
+  ]
+ },
+ "3": {
+  "prior": {
+   "bm25_rel": 0.286,
+   "bm25_logrank": -0.56,
+   "file_bm25_logrank": -0.877,
+   "file_mention": 0.197,
+   "name_mention": 0.17,
+   "class_mention": 0.101,
+   "log_chars": 0.213,
+   "is_method": -0.101,
+   "is_private": 0.116,
+   "log_file_funcs": -0.405
+  },
+  "own": {
+   "prior logit": 0.83,
+   "outline-only flag": 0.213,
+   "outline-only LLR": 0.601,
+   "read flag": 0.254,
+   "read LLR": -0.144,
+   "outline LLR given a read": 0.72,
+   "outline: score minus issue mean": 0.257,
+   "outline: gap to best": -0.413,
+   "outline: log rank": -0.397,
+   "read: score minus issue mean": 0.465,
+   "read: gap to best": 0.076,
+   "read: log rank": -0.503
+  },
+  "struct": {
+   "own": 1.034,
+   "max belief of a read same-file function": -0.302,
+   "max belief of a read same-class method": -0.033,
+   "log count of read same-file functions": 0.055,
+   "log count of read same-class methods": -0.034,
+   "max belief of any other read candidate": -0.602
+  },
+  "llr_outline": [
+   -2.55,
+   -0.05,
+   0.42,
+   0.87,
+   1.85,
+   2.17,
+   2.25,
+   4.5
+  ],
+  "llr_read": [
+   -1.81,
+   -0.9,
+   -0.31,
+   0.42,
+   1.1,
+   1.85,
+   2.38,
+   2.74
+  ]
+ },
+ "4": {
+  "prior": {
+   "bm25_rel": 0.198,
+   "bm25_logrank": -0.69,
+   "file_bm25_logrank": -1.061,
+   "file_mention": 0.112,
+   "name_mention": 0.292,
+   "class_mention": 0.07,
+   "log_chars": 0.196,
+   "is_method": -0.04,
+   "is_private": 0.158,
+   "log_file_funcs": -0.449
+  },
+  "own": {
+   "prior logit": 0.821,
+   "outline-only flag": 0.348,
+   "outline-only LLR": 0.646,
+   "read flag": 0.212,
+   "read LLR": 0.001,
+   "outline LLR given a read": 0.647,
+   "outline: score minus issue mean": 0.217,
+   "outline: gap to best": -0.294,
+   "outline: log rank": -0.708,
+   "read: score minus issue mean": 0.418,
+   "read: gap to best": -0.156,
+   "read: log rank": -0.223
+  },
+  "struct": {
+   "own": 1.023,
+   "max belief of a read same-file function": -0.011,
+   "max belief of a read same-class method": 0.785,
+   "log count of read same-file functions": 0.187,
+   "log count of read same-class methods": -0.269,
+   "max belief of any other read candidate": -1.23
+  },
+  "llr_outline": [
+   -2.53,
+   -0.22,
+   0.45,
+   0.93,
+   1.79,
+   2.46,
+   3.3,
+   5.7
+  ],
+  "llr_read": [
+   -2.16,
+   -0.73,
+   -0.04,
+   0.61,
+   1.28,
+   2.17,
+   3.26,
+   3.75
+  ]
+ }
+}

@@ -1,0 +1,3 @@
+judge,prompt,view,issues,yes_no_mass,auc,cost,judged,prior_hit1,prior_mrr,prior_acc5,judge_hit1,judge_mrr,judge_acc5,rrf_hit1,rrf_mrr,rrf_acc5
+qwen7b,yesno,skim,308,0.998,0.959,531.629,109.51,0.545,0.681,0.812,0.64,0.743,0.802,0.646,0.766,0.834
+qwen7b,yesno,read,308,0.998,0.947,1154.937,109.51,0.545,0.681,0.812,0.516,0.655,0.744,0.633,0.75,0.831

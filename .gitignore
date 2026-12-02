@@ -1,0 +1,22 @@
+# written when the scripts or the notebook run
+data/*
+!data/instances.parquet
+results/*repro*
+results/shipped/
+results/trace_*
+results/actions_*
+results/tts_*
+cars_pylib/
+cars_project/
+dist/
+logs/
+.runtime/
+*.zip
+# secrets
+.env
+*.env
+# caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
